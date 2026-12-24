@@ -1,0 +1,20 @@
+{
+  "name": "accesswatch",
+  "package": "accesswatch",
+  "version": "1.0.0",
+  "title": "مكتبة accesswatch للغة APL",
+  "description": "مكتبة accesswatch للغة APL. كلمات عربية للغة APL تلف حزمة accesswatch.",
+  "entry": "accesswatch_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "accesswatch"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "accesswatch"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-accesswatch"
+}
